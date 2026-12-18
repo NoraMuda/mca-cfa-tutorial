@@ -7,7 +7,7 @@ authors:
     given-names: Nora
     affiliation: "Department of Mathematical Sciences, Faculty of Science and Technology, Universiti Kebangsaan Malaysia"
     email: noramuda@ukm.edu.my
-     orcid: https://orcid.org/0000-0002-4337-3304
+     orcid: "https://orcid.org/0000-0002-4337-3304"
   version: 1.0.0
 license: MIT
 repository-code: "https://github.com/NoraMuda/mca-cfa-tutorial"
