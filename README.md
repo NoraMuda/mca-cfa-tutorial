@@ -2,7 +2,7 @@
 
 Code, data and outputs for the tutorial article:
 
-> Muda, N., & [co-authors]. (in review). *A tutorial on exploring and testing response patterns in categorical data: Multiple correspondence analysis and configural frequency analysis in R*. Submitted to *Behavior Research Methods*.
+> Muda, N. (in review). *A tutorial on exploring and testing response patterns in categorical data: Multiple correspondence analysis and configural frequency analysis in R*. Submitted to *Behavior Research Methods*.
 
 The tutorial shows how to explore categorical and Likert-type data with multiple correspondence analysis (MCA), and then test specific response configurations with configural frequency analysis (CFA), using a random split of the sample into an exploration half (A) and a confirmation half (B).
 
